@@ -1,0 +1,80 @@
+.main_heading{
+    display: inline-block;
+    margin: 0px; 
+}
+h1::first-letter{
+    font-size: 46px ;color: red;
+}
+h1{
+    /* background-color: blue; */
+    display: inline-block;
+}
+header{
+    background-color: gray;
+}
+
+header > div{
+    display: inline-block;
+    border: 2px;
+    /* box-sizing: border-box; */
+}
+nav{
+    display: inline-block;
+    text-align: right;
+    width:calc(100%-54px);
+    padding-left: 60%;
+}
+
+.tap_1{
+    margin-top: 10px;
+
+}
+.tap_2{
+    
+
+}
+.tap_3{
+    padding-left: 30px;
+
+}
+nav li{
+    display: inline-block;
+    margin-left: 30px;
+}
+ul{
+  
+    display:inline-block;
+}
+.tap_s{
+    margin-left: 200px;
+    display: flex;
+    
+}
+a{
+    text-decoration-line: none;
+    text-decoration-color: none;
+}
+.tap_1:hover,.tap_2:hover{
+    font-weight: bold;
+    color: white;
+}
+.tap_3{
+    background-color: red;
+    font-weight:bold;
+    border-radius: 3px;
+    border: 1px solid red;
+    color: white;
+    padding: 4px 4px 4px 4px;
+
+}
+.tap_3:hover{
+    background-color: white;
+    font-weight:bold;
+    border-radius: 3px;
+    border: 1px solid white;
+    color: red;
+    padding: 4px 4px 4px 4px;
+}
+ul :not(.test) :hover{
+    border-bottom: 2px solid white;
+}

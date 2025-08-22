@@ -1,0 +1,147 @@
+.about-section {
+  margin-top:0;
+  font-family: Arial, sans-serif;
+  background-color:#FFF5F2;
+  width:auto;
+  text-align: center;
+  height:150px;
+}
+nav {
+  background-color:#BBDCE5;
+  padding: 10px 0 ;
+  position:sticky;
+  top: 0;
+  z-index: 100;
+  justify-content: center;
+  text-align:left;
+  margin-bottom: 20px;
+
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+  text-align:center;
+  position:relative;
+
+}
+
+nav a {
+  text-decoration:underline;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+
+.home-section {
+  text-align: left;
+  padding: 60px 20px;
+  background-color:#ECEEDF;
+  width:auto;
+}
+
+
+.profile-img {
+  width:200px;
+  height: 230px;;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  position: absolute;
+  right: 60px;
+  top: 11%;
+  background-color: #9ECAD6;
+  
+}
+
+
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+  width:auto;
+  text-align:center;
+  margin: 0;
+  background-color:#FFFFF0;
+
+  
+}
+.skill{
+  text-align: center;
+}
+
+
+.card {
+  width: 120px;
+  padding: 10px;
+  border-radius: 10px;
+  background-color:#E2BBE9;
+ 
+  border-style:double;
+  width:auto;
+  text-align: center;
+}
+
+
+.card img {
+  width: 120px;
+  height: 120px;
+  box-shadow:10em ;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+
+.card p {
+  margin-top: 10px;
+  font-weight: bold;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.intern-section {
+  width: auto;
+  text-align: center;
+  margin:bottom 50px;
+ position:absolute center;
+ background-color: #E9E3DF;
+
+  
+}
+
+.socials  {
+  
+  position:fixed;
+  right: 5%;
+  top: 50%;
+  display: flex;
+  flex-direction: column;
+  padding: 5px;
+  background-color: #F5CBCB;
+   
+}
+.backgroundX{
+    background-image: url("ttps://colorhunt.co/palette/9ecad6748daef5cbcbffeae");
+}
+/* .background{
+  background-image: url(https://colorhunt.co/palette/9ecad6748daef5cbcbffeaea);
+
+} */
+.contact{
+  text-align: center;
+  background-color: #FFEAEA;
+}
+
+
+
+footer {
+  background: #0077b6;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 30px;
+}
